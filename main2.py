@@ -3,4 +3,8 @@ from langchain_groq import ChatGroq
 
 load_dotenv()
 
-model = 
+model = ChatGroq(model="groq/compound-mini",temperature=0)
+
+text = model.invoke("what isn antropic")
+
+print(text.content)
