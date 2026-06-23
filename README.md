@@ -1,4 +1,4 @@
-# 🦜🔗 LangChain + Groq Explorations
+# 🦜🔗 langChain + Groq Explorations
 
 A collection of examples and experiments demonstrating how to use **LangChain** with the **Groq API** for building LLM-powered applications — from basic prompt templates to autonomous agents with tool calling.
 
