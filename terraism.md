@@ -1,0 +1,3 @@
+Terrorism is the unlawful use or threat of violence, typically against civilians, to achieve political, ideological, or religious objectives. In an adult context, it involves organized groups or individuals who plan and execute attacks—such as bombings, shootings, or cyber‑attacks—to instill fear, coerce governments, or influence public opinion. These acts are designed to cause maximum psychological impact, disrupt societies, and draw attention to the perpetrators' goals. Counter‑terrorism efforts focus on intelligence gathering, law enforcement, de‑radicalization programs, and international cooperation to prevent and respond to such threats.
+*****************************************************
+negative

@@ -25,4 +25,5 @@ result =  chain.invoke({
 
 print(result)
 print(result['explanation'])
+print('*****************************************************')
 print(result['sentiment'])
